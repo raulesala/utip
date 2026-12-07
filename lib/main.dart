@@ -53,7 +53,7 @@ class _UtipState extends State<Utip> {
             child: Column(
               children: [
                 Text('Total per Person', style: style),
-                Text('\$43.89', style: style?.copyWith(color: theme.colorScheme.onPrimary, 
+                Text('\$23.89', style: style?.copyWith(color: theme.colorScheme.onPrimary, 
                   fontSize: theme.textTheme.displaySmall!.fontSize,
                   ),
                 ),
